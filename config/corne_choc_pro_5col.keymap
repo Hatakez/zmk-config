@@ -8,6 +8,7 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/rgb.h>
+#include <dt-bindings/zmk/outputs.h>
 
 // Local import of custom keybinds
 #include "includes/keymaps.dtsi"
@@ -35,10 +36,10 @@
         base_layer {
             display-name = "BASE";
             bindings = <
-  &kp Q        &kp W        &kp E       &kp R       &kp T  &kp C_MUTE   &kp C_PP     &kp Y     &kp U       &kp I       &kp O        &kp P
-  &mt LSHFT A  &mt LCTRL S  &mt LALT D  &mt LGUI F  &kp G  &mo CONNECT  &mo CONNECT  &kp H     &mt LGUI J  &mt LALT K  &mt LCTRL L  &mt RSHFT L_SQT
-  &kp Z        &kp X        &kp C       &kp V       &kp B                            &kp N     &kp M       &kp COMMA   &kp DOT      &kp L_MIN
-                            &mo SYMB    &kp SPACE   &lt MEDIA ESC                    &kp BSPC  &kp RET     &mo SYMB
+  &kp Q        &kp W        &kp E       &kp R       &kp T  &trans  &trans          &kp Y     &kp U       &kp I           &kp O        &kp P
+  &mt LSHFT A  &mt LCTRL S  &kp D       &kp F       &kp G  &trans  &studio_unlock  &kp H     &kp J       &kp K           &mt LCTRL L  &mt RSHFT L_SQT
+  &kp Z        &kp X        &mt LALT C  &mt LGUI V  &kp B                          &kp N     &mt LGUI M  &mt LALT COMMA  &kp DOT      &kp L_MIN
+                            &mo SYMB    &kp SPACE   &lt MEDIA ESC                  &kp BSPC  &kp RET     &mo SYMB
             >;
         };
 
@@ -48,7 +49,7 @@
   &trans  &kp EXCL    &kp L_CLN   &kp L_EQ    &kp L_PLUS  &trans  &trans  &kp L_AT    &kp L_LCRL  &kp L_RCRL  &kp L_STAR  &kp L_NORA
   &trans  &kp L_DQT   &kp L_BTCK  &kp L_HAT   &kp L_TIL   &trans  &trans  &kp L_LT    &kp L_LBKT  &kp L_RBKT  &kp L_GT    &kp L_NORO
   &trans  &kp L_PIPE  &kp L_AMPS  &kp L_DLLR  &kp L_HASH                  &kp L_BSLH  &kp L_LSQB  &kp L_RSQB  &kp L_SLH   &kp L_NORAE
-                      &trans      &trans      &trans                      &trans     &trans       &kp TAB
+                      &trans      &trans      &trans                      &trans      &trans      &kp TAB
             >;
         };
 
@@ -65,7 +66,7 @@
         conn_layer {
             display-name = "CONNECT";
             bindings = <
-  &kp F9  &kp F10  &kp F11  &kp F12  &trans  &trans  &trans  &trans  &trans        &trans        &trans        &trans
+  &kp F9  &kp F10  &kp F11  &kp F12  &trans  &trans  &trans  &trans  &out OUT_USB  &out OUT_BLE  &trans        &trans
   &kp F5  &kp F6   &kp F7   &kp F8   &trans  &trans  &trans  &trans  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &trans
   &kp F1  &kp F2   &kp F3   &kp F4   &trans                  &trans  &bt BT_NXT    &bt BT_PRV    &trans        &bt BT_CLR
                    &trans   &trans   &trans                  &trans  &trans        &trans
