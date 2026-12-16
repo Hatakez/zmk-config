@@ -37,10 +37,10 @@
         base_layer {
             display-name = "BASE";
             bindings = <
-  &kp Q        &kp W        &kp E       &kp R       &kp T  &trans      &studio_unlock  &kp Y     &kp U       &kp I           &kp O          &kp P
-  &kp A        &kp S        &kp D       &kp F       &kp G  &to GAMING  &mo CONNECT     &kp H     &kp J       &kp K           &kp L          &kp L_SQT
-  &mt LSHFT Z  &mt LCTRL X  &mt LALT C  &mt LGUI V  &kp B                              &kp N     &mt LGUI M  &mt LALT COMMA  &mt LCTRL DOT  &mt RSHFT L_MIN
-                            &mo SYMB    &kp SPACE   &lt MEDIA ESC                      &kp BSPC  &kp RET     &mo SYMB
+  &kp Q        &kp W        &kp E       &kp R       &kp T  &to GAMING   &studio_unlock  &kp Y     &kp U       &kp I           &kp O          &kp P
+  &kp A        &kp S        &kp D       &kp F       &kp G  &mo CONNECT  &trans          &kp H     &kp J       &kp K           &kp L          &kp L_SQT
+  &mt LSHFT Z  &mt LCTRL X  &mt LALT C  &mt LGUI V  &kp B                               &kp N     &mt LGUI M  &mt LALT COMMA  &mt LCTRL DOT  &mt RSHFT L_MIN
+                            &mo SYMB    &kp SPACE   &lt MEDIA ESC                       &kp BSPC  &kp RET     &mo SYMB
             >;
         };
 
@@ -78,10 +78,10 @@
         gaming {
             display-name = "GAMING";
             bindings = <
-  &kp TAB    &kp Q  &kp W  &kp E  &kp R  &trans    &studio_unlock  &kp Y  &kp U  &kp I      &kp O    &kp P
-  &kp LCTRL  &kp A  &kp S  &kp D  &kp F  &to BASE  &mo CONNECT     &kp H  &kp J  &kp K      &kp L    &kp L_SQT
-  &kp LSHFT  &kp Z  &kp X  &kp C  &kp V                            &kp N  &kp M  &kp COMMA  &kp DOT  &kp L_MIN
-             &kp LALT  &kp SPACE  &kp ESC                          &kp BSPC  &kp RET  &mo SYMB
+  &kp TAB    &kp Q  &kp W  &kp E  &kp R  &to BASE     &studio_unlock  &kp Y  &kp U  &kp I      &kp O    &kp P
+  &kp LCTRL  &kp A  &kp S  &kp D  &kp F  &to CONNECT  &trans          &kp H  &kp J  &kp K      &kp L    &kp L_SQT
+  &kp LSHFT  &kp Z  &kp X  &kp C  &kp V                               &kp N  &kp M  &kp COMMA  &kp DOT  &kp L_MIN
+             &kp LALT  &kp SPACE  &kp ESC                             &kp BSPC  &kp RET  &mo SYMB
             >;
         };
 };
